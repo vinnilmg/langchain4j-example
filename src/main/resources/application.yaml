@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: langchain4j-example
+
+server:
+  port: 8080
+
+langchain4j:
+  open-ai:
+    chat-model:
+      api-key: demo
+      model-name: gpt-4o-mini
+      log-requests: true
+      log-responses: true
